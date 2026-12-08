@@ -2,6 +2,11 @@
 
 一个移动端优先的英语精听播放器。上传音频和原文后，它会自动识别自然停顿并把原文变成可逐句停留的时间轴；也可以导入 SRT 字幕获得精确同步。
 
+## 在线体验
+
+- 应用：<https://limiu153.github.io/shengxi-breakpoint-player/>
+- GitHub：<https://github.com/Limiu153/shengxi-breakpoint-player>
+
 ## 功能
 
 - 每播放完指定句数自动暂停，可调为 1、2、3 或 5 句。
