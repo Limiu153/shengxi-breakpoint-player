@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f3f1e9" />
+    <meta
+      name="description"
+      content="声隙：逐句暂停、自由跳转的英语精听播放器。"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="声隙" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./assets/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./assets/icons/icon-192.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>声隙 · 逐句英语精听</title>
+  </head>
+  <body data-view="player">
+    <svg class="svg-sprite" aria-hidden="true">
+      <symbol id="i-headphones" viewBox="0 0 24 24">
+        <path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H5a1 1 0 0 1-1-1v-5Zm16 0h-3v6h2a1 1 0 0 0 1-1v-5Z" />
+      </symbol>
+      <symbol id="i-library" viewBox="0 0 24 24">
+        <path d="M4 19V5m5 14V5m6 14V5m5 14V5M2 19h20" />
+      </symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24">
+        <path d="M4 19V9m5 10V5m5 14v-7m5 7V3" />
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M12 5v14M5 12h14" />
+      </symbol>
+      <symbol id="i-chevron-left" viewBox="0 0 24 24">
+        <path d="m15 18-6-6 6-6" />
+      </symbol>
+      <symbol id="i-chevron-right" viewBox="0 0 24 24">
+        <path d="m9 18 6-6-6-6" />
+      </symbol>
+      <symbol id="i-more" viewBox="0 0 24 24">
+        <circle cx="5" cy="12" r="1" />
+        <circle cx="12" cy="12" r="1" />
+        <circle cx="19" cy="12" r="1" />
+      </symbol>
+      <symbol id="i-play" viewBox="0 0 24 24">
+        <path d="m8 5 11 7-11 7V5Z" />
+      </symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24">
+        <path d="M9 5v14M15 5v14" />
+      </symbol>
+      <symbol id="i-prev" viewBox="0 0 24 24">
+        <path d="M6 5v14M18 6l-8 6 8 6V6Z" />
+      </symbol>
+      <symbol id="i-next" viewBox="0 0 24 24">
+        <path d="M18 5v14M6 6l8 6-8 6V6Z" />
+      </symbol>
+      <symbol id="i-volume" viewBox="0 0 24 24">
+        <path d="M4 10v4h4l5 4V6L8 10H4Zm12-2a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" />
+      </symbol>
+      <symbol id="i-repeat" viewBox="0 0 24 24">
+        <path d="m17 2 4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4m14-1v2a3 3 0 0 1-3 3H3" />
+      </symbol>
+      <symbol id="i-sliders" viewBox="0 0 24 24">
+        <path d="M4 7h10m4 0h2M4 17h3m4 0h9M14 4v6M7 14v6" />
+      </symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24">
+        <path d="M12 16V3m0 0L7 8m5-5 5 5M5 14v6h14v-6" />
+      </symbol>
+      <symbol id="i-file" viewBox="0 0 24 24">
+        <path d="M6 2h8l4 4v16H6V2Zm8 0v5h5M9 12h6m-6 4h6" />
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 7v5l3 2" />
+      </symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24">
+        <path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10Z" />
+      </symbol>
+      <symbol id="i-x" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M18 6 6 18" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m5 12 4 4L19 6" />
+      </symbol>
+      <symbol id="i-align" viewBox="0 0 24 24">
+        <path d="M4 4v16M8 8h12M8 16h8M8 12h10" />
+      </symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24">
+        <path d="M4 7h16M9 3h6l1 4H8l1-4Zm-2 4 1 14h8l1-14M10 11v6m4-6v6" />
+      </symbol>
+      <symbol id="i-download" viewBox="0 0 24 24">
+        <path d="M12 3v13m0 0 5-5m-5 5-5-5M5 21h14" />
+      </symbol>
+      <symbol id="i-wave" viewBox="0 0 24 24">
+        <path d="M2 12h2l2-6 3 13 3-16 3 18 2-9h5" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14m-5-5 5 5-5 5" />
+      </symbol>
+    </svg>
+
+    <div class="app-shell">
+      <aside class="side-rail">
+        <button class="brand" type="button" data-view-link="player" aria-label="返回播放器">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span><span></span>
+          </span>
+          <span class="brand-copy">
+            <strong>声隙</strong>
+            <small>SHENGXI</small>
+          </span>
+        </button>
+
+        <nav class="rail-nav" aria-label="主导航">
+          <button class="rail-link" type="button" data-view-link="library">
+            <svg><use href="#i-library"></use></svg>
+            <span>精听素材</span>
+          </button>
+          <button class="rail-link is-active" type="button" data-view-link="player">
+            <svg><use href="#i-headphones"></use></svg>
+            <span>正在精听</span>
+            <i class="nav-dot"></i>
+          </button>
+          <button class="rail-link" type="button" data-view-link="progress">
+            <svg><use href="#i-chart"></use></svg>
+            <span>学习记录</span>
+          </button>
+        </nav>
+
+        <div class="rail-spacer"></div>
+
+        <section class="goal-card" aria-label="今日精听目标">
+          <div class="goal-ring" id="goalRing">
+            <svg><use href="#i-wave"></use></svg>
+          </div>
+          <div>
+            <span>今日精听</span>
+            <strong id="goalMinutes">0 / 20 分钟</strong>
+          </div>
+        </section>
+
+        <button class="install-card" id="installBtn" type="button" hidden>
+          <svg><use href="#i-download"></use></svg>
+          <span>
+            <strong>安装到手机</strong>
+            <small>像 App 一样使用</small>
+          </span>
+        </button>
+
+        <div class="rail-note">
+          <span class="rail-note-dot"></span>
+          <p>听见停顿，<br />也听见进步。</p>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div class="topbar-title">
+            <button class="mobile-brand" type="button" data-view-link="player">
+              <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+              <strong>声隙</strong>
+            </button>
+            <p id="pageEyebrow">NOW LISTENING</p>
+            <h1 id="pageTitle">逐句精听</h1>
+          </div>
+          <div class="topbar-actions">
+            <div class="streak-pill" title="连续精听 7 天">
+              <svg><use href="#i-spark"></use></svg>
+              <span>7 天</span>
+            </div>
+            <button class="icon-button topbar-library" type="button" data-view-link="library" aria-label="打开素材库">
+              <svg><use href="#i-library"></use></svg>
+            </button>
+            <button class="button button--dark import-trigger" type="button">
+              <svg><use href="#i-plus"></use></svg>
+              <span>添加听力</span>
+            </button>
+          </div>
+        </header>
+
+        <section class="view library-view" id="libraryView" hidden>
+          <div class="library-intro">
+            <div>
+              <span class="eyebrow">YOUR LISTENING ROOM</span>
+              <h2>今天，慢一点听。</h2>
+              <p>每一句都值得停留。把长音频拆成听得懂的小段，留下真正进入耳朵的声音。</p>
+            </div>
+            <div class="library-stat">
+              <span>本周完成</span>
+              <strong>4</strong>
+              <small>段精听</small>
+            </div>
+          </div>
+
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">BUILT IN</span>
+              <h3>精选素材</h3>
+            </div>
+            <span class="section-count" id="builtinCount">5 段内置 · 随时离线播放</span>
+          </div>
+          <div class="lesson-grid" id="lessonGrid"></div>
+
+          <div class="import-panel">
+            <div class="import-visual" aria-hidden="true">
+              <span class="import-disc"></span>
+              <span class="import-line line-a"></span>
+              <span class="import-line line-b"></span>
+              <span class="import-line line-c"></span>
+            </div>
+            <div class="import-copy">
+              <span class="eyebrow">YOUR OWN MATERIAL</span>
+              <h3>把正在学的材料带进来</h3>
+              <p>上传音频和原文。我们会检测自然停顿，把原文变成可以逐句停留的时间轴。</p>
+              <div class="format-tags">
+                <span>MP3 / WAV / M4A</span>
+                <span>SRT 精确同步</span>
+                <span>本地保存</span>
+              </div>
+            </div>
+            <button class="button button--lime import-trigger" type="button">
+              <svg><use href="#i-upload"></use></svg>
+              上传听力
+            </button>
+          </div>
+        </section>
+
+        <section class="view player-view" id="playerView">
+          <div class="player-heading">
+            <div class="player-heading-main">
+              <button class="back-button" type="button" data-view-link="library" aria-label="返回素材库">
+                <svg><use href="#i-chevron-left"></use></svg>
+              </button>
+              <div class="player-heading-copy">
+                <span class="eyebrow">FOCUS SESSION · <span id="lessonEpisode">EP. 01</span></span>
+                <h2 id="lessonTitle">Coffee by the River</h2>
+              </div>
+            </div>
+            <div class="player-heading-actions">
+              <button class="sync-pill" id="alignmentButton" type="button" title="检查或校准时间轴">
+                <span class="sync-dot"></span>
+                <span id="alignmentLabel">时间轴已同步</span>
+                <svg><use href="#i-align"></use></svg>
+              </button>
+              <button class="icon-button" id="moreButton" type="button" aria-label="更多选项">
+                <svg><use href="#i-more"></use></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="player-grid">
+            <section class="listen-card" aria-label="播放器">
+              <div class="listen-card-glow"></div>
+              <div class="cover-art" id="coverArt" data-theme="citrus">
+                <div class="cover-top">
+                  <span>FIELD NOTES</span>
+                  <span id="coverLevel">B1 · US</span>
+                </div>
+                <div class="cover-core" aria-hidden="true">
+                  <span class="cover-orbit orbit-one"></span>
+                  <span class="cover-orbit orbit-two"></span>
+                  <span class="cover-equator"></span>
+                  <span class="cover-pause"><i></i><i></i></span>
+                </div>
+                <div class="cover-number" id="coverNumber">01</div>
+                <div class="cover-bottom">
+                  <span id="lessonCategory">日常美语</span>
+                  <strong id="coverTitle">Coffee<br />by the River</strong>
+                </div>
+              </div>
+
+              <div class="listen-copy">
+                <div class="listen-meta">
+                  <span class="live-label"><i></i> NOW PLAYING</span>
+                  <span id="lessonLevel">B1 · 美式发音</span>
+                </div>
+                <h3 id="listenTitle">Coffee by the River</h3>
+                <p id="lessonSubtitle">河边的咖啡店</p>
+              </div>
+
+              <div class="waveform-wrap">
+                <div class="waveform" id="waveform" aria-hidden="true"></div>
+                <input
+                  class="waveform-range"
+                  id="progressRange"
+                  type="range"
+                  min="0"
+                  max="1000"
+                  value="0"
+                  step="1"
+                  aria-label="播放进度"
+                />
+                <div class="waveform-time">
+                  <span id="currentTime">00:00</span>
+                  <span id="durationTime">00:50</span>
+                </div>
+              </div>
+
+              <div class="now-line" id="nowLine">
+                <span class="now-line-index">01</span>
+                <p id="currentSentenceText">Last weekend, I found a tiny coffee shop near the river.</p>
+              </div>
+
+              <div class="transport desktop-transport">
+                <button class="skip-button" type="button" data-action="previous-sentence" aria-label="上一句">
+                  <svg><use href="#i-prev"></use></svg>
+                </button>
+                <button class="play-button" type="button" data-action="toggle-play" aria-label="播放">
+                  <svg class="play-icon"><use href="#i-play"></use></svg>
+                  <svg class="pause-icon"><use href="#i-pause"></use></svg>
+                </button>
+                <button class="skip-button" type="button" data-action="next-sentence" aria-label="下一句">
+                  <svg><use href="#i-next"></use></svg>
+                </button>
+              </div>
+
+              <div class="breakpoint-panel">
+                <div class="breakpoint-heading">
+                  <span><i></i> 自动断点</span>
+                  <strong id="breakSummary">每 1 句暂停</strong>
+                </div>
+                <div class="breakpoint-row">
+                  <div class="stepper">
+                    <button type="button" data-action="break-minus" aria-label="减少断点密度">
+                      <span>−</span>
+                    </button>
+                    <div>
+                      <strong class="break-value">1</strong>
+                      <span>句后暂停</span>
+                    </div>
+                    <button type="button" data-action="break-plus" aria-label="增加断点密度">
+                      <span>+</span>
+                    </button>
+                  </div>
+                  <div class="break-state" id="breakState">
+                    <span class="break-state-icon"><svg><use href="#i-pause"></use></svg></span>
+                    <span><strong>句尾休息</strong><small>本组剩余 1 句</small></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="player-utility">
+                <button class="utility-button" type="button" data-action="cycle-speed">
+                  <span class="speed-value">1.0×</span>
+                  <span>语速</span>
+                </button>
+                <span class="utility-divider"></span>
+                <button class="utility-button" type="button" data-action="toggle-repeat">
+                  <svg><use href="#i-repeat"></use></svg>
+                  <span>循环本组</span>
+                </button>
+                <span class="utility-divider"></span>
+                <button class="utility-button" type="button" data-action="restart-sentence">
+                  <svg><use href="#i-volume"></use></svg>
+                  <span>再听本句</span>
+                </button>
+              </div>
+            </section>
+
+            <section class="transcript-card" aria-labelledby="transcriptTitle">
+              <div class="transcript-header">
+                <div>
+                  <span class="eyebrow">SCRIPT / ORIGINAL TEXT</span>
+                  <h3 id="transcriptTitle">原文</h3>
+                </div>
+                <div class="transcript-tools">
+                  <span class="sentence-count" id="sentenceCount">8 句</span>
+                  <button class="text-button" id="calibrateButton" type="button">
+                    <svg><use href="#i-sliders"></use></svg>
+                    校准
+                  </button>
+                </div>
+              </div>
+
+              <div class="transcript-scroll" id="transcriptScroll">
+                <div class="transcript-list" id="transcriptList"></div>
+              </div>
+
+              <div class="transcript-footer">
+                <span class="footer-tip-icon"><svg><use href="#i-spark"></use></svg></span>
+                <p><strong>轻点任意单词</strong>，即可回到它所在的句子重新听。</p>
+                <span class="footer-shortcut">空格键 播放 / 暂停</span>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view progress-view" id="progressView" hidden>
+          <div class="progress-hero">
+            <span class="eyebrow">YOUR LISTENING FOOTPRINT</span>
+            <h2>耳朵会记住<br />每一次停留。</h2>
+            <p>不追求听完多少，而是确认每一句都真正听见。</p>
+            <div class="progress-hero-stats">
+              <div><strong id="progressToday">0</strong><span>今日分钟</span></div>
+              <div><strong>7</strong><span>连续天数</span></div>
+              <div><strong id="progressLessons">3</strong><span>素材数量</span></div>
+            </div>
+          </div>
+          <div class="week-card">
+            <div class="section-heading compact">
+              <div>
+                <span class="eyebrow">THIS WEEK</span>
+                <h3>精听节奏</h3>
+              </div>
+            </div>
+            <div class="week-chart" id="weekChart"></div>
+          </div>
+          <section class="history-card">
+            <div class="section-heading compact">
+              <div>
+                <span class="eyebrow">RECENT</span>
+                <h3>最近听过</h3>
+              </div>
+            </div>
+            <div id="historyList"></div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <nav class="mobile-tabbar" aria-label="移动端导航">
+      <button type="button" data-view-link="library">
+        <svg><use href="#i-library"></use></svg>
+        <span>素材</span>
+      </button>
+      <button class="is-active" type="button" data-view-link="player">
+        <span class="tab-play"><svg><use href="#i-headphones"></use></svg></span>
+        <span>精听</span>
+      </button>
+      <button type="button" data-view-link="progress">
+        <svg><use href="#i-chart"></use></svg>
+        <span>记录</span>
+      </button>
+    </nav>
+
+    <section class="mobile-dock" id="mobileDock" aria-label="快捷播放器">
+      <div class="mobile-dock-line">
+        <span id="dockSentence">第 1 / 8 句</span>
+        <span id="dockState">句尾自动暂停</span>
+      </div>
+      <div class="dock-progress"><span id="dockProgress"></span></div>
+      <div class="mobile-dock-main">
+        <button type="button" class="dock-break" data-action="cycle-break">
+          <span class="dock-break-dot"></span>
+          <span><strong class="break-value">1</strong> 句</span>
+        </button>
+        <div class="dock-transport">
+          <button type="button" data-action="previous-sentence" aria-label="上一句">
+            <svg><use href="#i-prev"></use></svg>
+          </button>
+          <button class="dock-play" type="button" data-action="toggle-play" aria-label="播放">
+            <svg class="play-icon"><use href="#i-play"></use></svg>
+            <svg class="pause-icon"><use href="#i-pause"></use></svg>
+          </button>
+          <button type="button" data-action="next-sentence" aria-label="下一句">
+            <svg><use href="#i-next"></use></svg>
+          </button>
+        </div>
+        <button type="button" class="dock-speed" data-action="cycle-speed">
+          <span class="speed-value">1.0×</span>
+        </button>
+      </div>
+    </section>
+
+    <dialog class="sheet-dialog import-dialog" id="importDialog">
+      <form method="dialog" class="sheet" id="importForm">
+        <span class="sheet-handle" aria-hidden="true"></span>
+        <header class="sheet-header">
+          <div>
+            <span class="eyebrow">ADD LISTENING</span>
+            <h2>添加一段听力</h2>
+          </div>
+          <button class="icon-button dialog-close" type="button" data-close-dialog aria-label="关闭">
+            <svg><use href="#i-x"></use></svg>
+          </button>
+        </header>
+
+        <div class="import-steps">
+          <span class="is-complete"><i>1</i> 音频</span>
+          <span class="step-line"></span>
+          <span><i>2</i> 原文</span>
+          <span class="step-line"></span>
+          <span><i>3</i> 对齐</span>
+        </div>
+
+        <label class="file-drop" id="fileDrop">
+          <input id="audioFileInput" type="file" accept="audio/*,.mp3,.wav,.m4a,.ogg,.aac" />
+          <span class="file-drop-icon"><svg><use href="#i-upload"></use></svg></span>
+          <span class="file-drop-copy">
+            <strong id="audioFileName">选择音频文件</strong>
+            <small>MP3、WAV、M4A，建议不超过 50 MB</small>
+          </span>
+          <span class="file-drop-action">浏览</span>
+        </label>
+
+        <div class="form-field">
+          <div class="field-label">
+            <label for="lessonNameInput">素材名称</label>
+            <span>可选</span>
+          </div>
+          <input
+            class="text-input"
+            id="lessonNameInput"
+            type="text"
+            maxlength="80"
+            placeholder="例如：BBC 6 Minute English"
+          />
+        </div>
+
+        <div class="form-field">
+          <div class="field-label">
+            <label for="transcriptInput">英文原文</label>
+            <label class="mini-file-button">
+              <input id="srtFileInput" type="file" accept=".srt,.vtt,text/plain" />
+              <svg><use href="#i-file"></use></svg>
+              导入 SRT
+            </label>
+          </div>
+          <textarea
+            class="text-area"
+            id="transcriptInput"
+            rows="7"
+            placeholder="粘贴英文原文，或用 SRT 文件导入精确时间轴。&#10;&#10;Last weekend, I found a tiny coffee shop..."
+          ></textarea>
+          <div class="alignment-note" id="alignmentNote">
+            <svg><use href="#i-spark"></use></svg>
+            <p>普通原文会自动检测音频停顿并估算句子边界；SRT 文件则直接使用精确时间轴。</p>
+          </div>
+        </div>
+
+        <div class="privacy-note">
+          <svg><use href="#i-check"></use></svg>
+          <span>音频和原文只保存在当前设备，不会上传。</span>
+        </div>
+
+        <footer class="sheet-actions">
+          <button class="button button--ghost" type="button" data-close-dialog>取消</button>
+          <button class="button button--dark save-lesson" id="saveLessonButton" type="submit">
+            <span>保存并开始精听</span>
+            <svg><use href="#i-arrow"></use></svg>
+          </button>
+        </footer>
+      </form>
+    </dialog>
+
+    <dialog class="sheet-dialog calibrate-dialog" id="calibrateDialog">
+      <form method="dialog" class="sheet sheet--small">
+        <span class="sheet-handle" aria-hidden="true"></span>
+        <header class="sheet-header">
+          <div>
+            <span class="eyebrow">FINE TUNE</span>
+            <h2>校准句子边界</h2>
+          </div>
+          <button class="icon-button dialog-close" type="button" data-close-dialog aria-label="关闭">
+            <svg><use href="#i-x"></use></svg>
+          </button>
+        </header>
+        <p class="calibrate-copy">
+          播放到一句话结束的位置，点一次“设为本句结尾”。依次校准会更准确。
+        </p>
+        <div class="calibrate-word">
+          <span id="calibrateSentenceIndex">第 1 / 8 句</span>
+          <p id="calibrateSentenceText">正在载入原文…</p>
+          <div>
+            <span id="calibrateCurrentTime">00:00</span>
+            <button class="inline-play" type="button" data-action="toggle-play" aria-label="试听">
+              <svg class="play-icon"><use href="#i-play"></use></svg>
+              <svg class="pause-icon"><use href="#i-pause"></use></svg>
+            </button>
+          </div>
+        </div>
+        <div class="calibrate-actions">
+          <button class="button button--ghost" id="calibrateSkipButton" type="button">跳过此句</button>
+          <button class="button button--lime" id="calibrateMarkButton" type="button">
+            <svg><use href="#i-check"></use></svg>
+            设为本句结尾
+          </button>
+        </div>
+        <div class="calibrate-footer">
+          <span>已校准 <strong id="calibrateCount">0</strong> 个边界</span>
+          <button class="text-button" id="saveCalibrationButton" type="button">完成校准</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog class="sheet-dialog options-dialog" id="optionsDialog">
+      <form method="dialog" class="sheet sheet--small">
+        <span class="sheet-handle" aria-hidden="true"></span>
+        <header class="sheet-header">
+          <div>
+            <span class="eyebrow">LESSON OPTIONS</span>
+            <h2>素材选项</h2>
+          </div>
+          <button class="icon-button dialog-close" type="button" data-close-dialog aria-label="关闭">
+            <svg><use href="#i-x"></use></svg>
+          </button>
+        </header>
+        <div class="option-list">
+          <button type="button" class="option-row" id="calibrateOption">
+            <span class="option-icon"><svg><use href="#i-sliders"></use></svg></span>
+            <span><strong>调整句子边界</strong><small>用播放位置手动校准</small></span>
+            <svg class="option-arrow"><use href="#i-chevron-right"></use></svg>
+          </button>
+          <button type="button" class="option-row" id="deleteLessonOption" hidden>
+            <span class="option-icon option-icon--danger"><svg><use href="#i-trash"></use></svg></span>
+            <span><strong>删除这个素材</strong><small>同时清除本机保存的音频</small></span>
+            <svg class="option-arrow"><use href="#i-chevron-right"></use></svg>
+          </button>
+        </div>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">
+      <span class="toast-icon"><svg><use href="#i-check"></use></svg></span>
+      <span id="toastText">已保存</span>
+    </div>
+
+    <audio id="audio" preload="metadata"></audio>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

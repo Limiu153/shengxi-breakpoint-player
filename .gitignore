@@ -1,0 +1,7 @@
+.edge-*/
+.tmp/
+.tools/
+.vercel/
+.env*
+*-preview*.png
+*-cdp*.png

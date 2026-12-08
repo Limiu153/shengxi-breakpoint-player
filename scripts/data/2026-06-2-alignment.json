@@ -1,0 +1,1113 @@
+{
+  "duration": 1403.5330612244898,
+  "characterCount": 13364,
+  "confidence": 0.6029193754045963,
+  "pauseCount": 8,
+  "method": "audio",
+  "segments": [
+    {
+      "text": "College English Test, Band 4, Part 2, Listening Comprehension.",
+      "start": 0,
+      "end": 4.96,
+      "aligned": true
+    },
+    {
+      "text": "Section A, Directions.",
+      "start": 4.96,
+      "end": 7.38,
+      "aligned": true
+    },
+    {
+      "text": "In this section, you will hear three news reports.",
+      "start": 7.38,
+      "end": 13.029,
+      "aligned": false
+    },
+    {
+      "text": "At the end of each news report, you will hear two or three questions.",
+      "start": 13.029,
+      "end": 19.28,
+      "aligned": false
+    },
+    {
+      "text": "Both the news report and the questions will be spoken only once.",
+      "start": 19.28,
+      "end": 28.106,
+      "aligned": false
+    },
+    {
+      "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D. Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+      "start": 28.106,
+      "end": 48.6,
+      "aligned": false
+    },
+    {
+      "text": "News report one.",
+      "start": 48.6,
+      "end": 50.861,
+      "aligned": false
+    },
+    {
+      "text": "A 104-year-old woman is selling the house she has lived in since she was two years old.",
+      "start": 50.861,
+      "end": 60.06,
+      "aligned": false
+    },
+    {
+      "text": "Nancy Gifford was born months after the end of the First World War, and spent 102 years living in her three-bedroom house in the Somerset Village of Street.",
+      "start": 60.06,
+      "end": 77.4,
+      "aligned": true
+    },
+    {
+      "text": "She is now putting it on the market, having lived in it through the Second World War and the invention of television.",
+      "start": 77.4,
+      "end": 89.96,
+      "aligned": true
+    },
+    {
+      "text": "Her family bought the house for £200 in 1921.",
+      "start": 89.96,
+      "end": 94.715,
+      "aligned": true
+    },
+    {
+      "text": "And it is now priced at some £170,000.",
+      "start": 94.715,
+      "end": 99.48,
+      "aligned": false
+    },
+    {
+      "text": "According to the Bank of England's inflation calculator, £200 in 1921 would be worth £7,750 today.",
+      "start": 99.48,
+      "end": 108.871,
+      "aligned": false
+    },
+    {
+      "text": "According to the estate agent, the house was built in 1882 and originally featured a well for the entire road.",
+      "start": 108.871,
+      "end": 120.329,
+      "aligned": false
+    },
+    {
+      "text": "Except for some changes in the toilet and wash area, much of the house remains the same.",
+      "start": 120.329,
+      "end": 129.969,
+      "aligned": false
+    },
+    {
+      "text": "Mrs. Gifford is selling the house and moving to a nursing home in nearby Glastonbury because of her health.",
+      "start": 129.969,
+      "end": 140.821,
+      "aligned": false
+    },
+    {
+      "text": "Questions 1 and 2 are based on the news report you have just heard.",
+      "start": 140.821,
+      "end": 148.901,
+      "aligned": false
+    },
+    {
+      "text": "Question 1.",
+      "start": 148.901,
+      "end": 150.45,
+      "aligned": false
+    },
+    {
+      "text": "What does the news report say about Nancy Gifford?",
+      "start": 150.45,
+      "end": 153.82,
+      "aligned": false
+    },
+    {
+      "text": "Question 2.",
+      "start": 153.82,
+      "end": 157.306,
+      "aligned": false
+    },
+    {
+      "text": "Why is Mrs. Gifford selling the house?",
+      "start": 157.306,
+      "end": 161.53,
+      "aligned": false
+    },
+    {
+      "text": "News report two.",
+      "start": 161.53,
+      "end": 163.587,
+      "aligned": false
+    },
+    {
+      "text": "The navy rescued a man who survived 24 days floating in the sea on a boat by eating tomato sauce and vegetable powder.",
+      "start": 163.587,
+      "end": 176.606,
+      "aligned": false
+    },
+    {
+      "text": "The man, 47, wrote the word \"HELP\" in English on the boat, which was key to his rescue.",
+      "start": 176.606,
+      "end": 186.787,
+      "aligned": false
+    },
+    {
+      "text": "The man told authorities that his experience began in December when currents swept the sailboat out to sea while he was making repairs.",
+      "start": 186.787,
+      "end": 199.3,
+      "aligned": false
+    },
+    {
+      "text": "To survive, the man collected rainwater with a cloth.",
+      "start": 199.3,
+      "end": 205.437,
+      "aligned": false
+    },
+    {
+      "text": "He had to constantly remove water from the boat to prevent it from sinking.",
+      "start": 205.437,
+      "end": 213.55,
+      "aligned": false
+    },
+    {
+      "text": "He also tried to light a fire to send a distress signal without success.",
+      "start": 213.55,
+      "end": 219.12,
+      "aligned": false
+    },
+    {
+      "text": "Finally, a plane passed by and he signaled with a mirror.",
+      "start": 219.12,
+      "end": 231.5,
+      "aligned": false
+    },
+    {
+      "text": "He said the navy told him that he was spotted when the plane passed again.",
+      "start": 231.5,
+      "end": 236.576,
+      "aligned": false
+    },
+    {
+      "text": "The sailboat was abandoned at sea when the man was picked up by a nearby merchant ship.",
+      "start": 236.576,
+      "end": 246.3,
+      "aligned": true
+    },
+    {
+      "text": "He was found in good health but had lost weight.",
+      "start": 246.3,
+      "end": 252.194,
+      "aligned": true
+    },
+    {
+      "text": "Questions 3 and 4 are based on the news report you have just heard.",
+      "start": 252.194,
+      "end": 260.273,
+      "aligned": false
+    },
+    {
+      "text": "Question 3.",
+      "start": 260.273,
+      "end": 261.822,
+      "aligned": false
+    },
+    {
+      "text": "What does the news report say was key to the man's rescue?",
+      "start": 261.822,
+      "end": 267.3,
+      "aligned": false
+    },
+    {
+      "text": "Question 4.",
+      "start": 267.3,
+      "end": 270.303,
+      "aligned": false
+    },
+    {
+      "text": "What do we learn about the man when he was rescued?",
+      "start": 270.303,
+      "end": 276.693,
+      "aligned": false
+    },
+    {
+      "text": "News report three.",
+      "start": 276.693,
+      "end": 278.751,
+      "aligned": false
+    },
+    {
+      "text": "The board of Denver public schools is set to close several elementary and middle schools to make up for a decreased budget caused by declining enrollment.",
+      "start": 278.751,
+      "end": 293.589,
+      "aligned": false
+    },
+    {
+      "text": "The specific schools will be announced in the coming days, a district spokesperson said.",
+      "start": 293.589,
+      "end": 301.896,
+      "aligned": false
+    },
+    {
+      "text": "The school board approved criteria to close schools with fewer than 215 students, as well as schools with fewer than 275 students and a projected decline in enrollment.",
+      "start": 301.896,
+      "end": 317.785,
+      "aligned": false
+    },
+    {
+      "text": "In the next three years, the district expects to enroll 3,000 fewer elementary and middle school students, it said.",
+      "start": 317.785,
+      "end": 331.72,
+      "aligned": false
+    },
+    {
+      "text": "\"3,000 students may not seem like that many students, but to a budget where you're receiving per-pupil funding, that's about 36 million dollars,\" district spokesperson Scott Pribble said.",
+      "start": 331.72,
+      "end": 343.76,
+      "aligned": false
+    },
+    {
+      "text": "\"We know that there are impacts and it's heartbreaking and difficult work.",
+      "start": 343.76,
+      "end": 351.847,
+      "aligned": false
+    },
+    {
+      "text": "But in order for the district to stay out of debt, it's a step that needs to be taken,\" he said.",
+      "start": 351.847,
+      "end": 363.685,
+      "aligned": false
+    },
+    {
+      "text": "The district said the decreased budget means it cannot provide the same mental health supports, social and emotional services or specialized programming to schools with lower enrollment.",
+      "start": 363.685,
+      "end": 380.5,
+      "aligned": false
+    },
+    {
+      "text": "Questions 5 to 7 are based on the news report you have just heard.",
+      "start": 380.5,
+      "end": 387.404,
+      "aligned": false
+    },
+    {
+      "text": "Question 5.",
+      "start": 387.404,
+      "end": 388.953,
+      "aligned": false
+    },
+    {
+      "text": "What do we learn about the elementary and middle schools to be closed in Denver?",
+      "start": 388.953,
+      "end": 401.1,
+      "aligned": false
+    },
+    {
+      "text": "Question 6.",
+      "start": 401.1,
+      "end": 402.5,
+      "aligned": false
+    },
+    {
+      "text": "What does the Denver district expect to do in the next three years?",
+      "start": 402.5,
+      "end": 406.662,
+      "aligned": false
+    },
+    {
+      "text": "Question 7.",
+      "start": 406.662,
+      "end": 408.21,
+      "aligned": false
+    },
+    {
+      "text": "Why are some schools in Denver to be closed according to the district spokesperson?",
+      "start": 408.21,
+      "end": 416.5,
+      "aligned": false
+    },
+    {
+      "text": "Section B, Directions.",
+      "start": 416.5,
+      "end": 418.64,
+      "aligned": false
+    },
+    {
+      "text": "In this section, you will hear two long conversations.",
+      "start": 418.64,
+      "end": 424.142,
+      "aligned": false
+    },
+    {
+      "text": "At the end of each conversation, you will hear four questions.",
+      "start": 424.142,
+      "end": 430.76,
+      "aligned": false
+    },
+    {
+      "text": "Both the conversation and the questions will be spoken only once.",
+      "start": 430.76,
+      "end": 437.378,
+      "aligned": false
+    },
+    {
+      "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D. Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "start": 437.378,
+      "end": 458.075,
+      "aligned": false
+    },
+    {
+      "text": "Conversation one.",
+      "start": 458.075,
+      "end": 459.754,
+      "aligned": false
+    },
+    {
+      "text": "M: Good afternoon, Theatre Bookings International.",
+      "start": 459.754,
+      "end": 465.787,
+      "aligned": false
+    },
+    {
+      "text": "My name's Philip.",
+      "start": 465.787,
+      "end": 466.24,
+      "aligned": false
+    },
+    {
+      "text": "How may I help you today?",
+      "start": 466.24,
+      "end": 469.469,
+      "aligned": false
+    },
+    {
+      "text": "W: Oh, good afternoon.",
+      "start": 469.469,
+      "end": 472.133,
+      "aligned": false
+    },
+    {
+      "text": "My name's Helen.",
+      "start": 472.133,
+      "end": 473.26,
+      "aligned": false
+    },
+    {
+      "text": "I've been trying to book tickets for the musical Cats in London on the evening of May the 28th, but I can't get the computer to accept my card payment.",
+      "start": 473.26,
+      "end": 491.445,
+      "aligned": false
+    },
+    {
+      "text": "I've tried three times, but it just doesn't want to take it.",
+      "start": 491.445,
+      "end": 498.376,
+      "aligned": false
+    },
+    {
+      "text": "M: That's OK, madam.",
+      "start": 498.376,
+      "end": 500.976,
+      "aligned": false
+    },
+    {
+      "text": "I can book it and take the payment over the phone if that's not a problem for you.",
+      "start": 500.976,
+      "end": 511.156,
+      "aligned": false
+    },
+    {
+      "text": "W: That would be wonderful.",
+      "start": 511.156,
+      "end": 514.362,
+      "aligned": false
+    },
+    {
+      "text": "I'm not very good with computers.",
+      "start": 514.362,
+      "end": 516.76,
+      "aligned": false
+    },
+    {
+      "text": "My husband usually does all of these things, but he is in Italy on a business trip until next Thursday, and I know how quickly these things can sell out.",
+      "start": 516.76,
+      "end": 534.854,
+      "aligned": false
+    },
+    {
+      "text": "M: They do indeed, madam.",
+      "start": 534.854,
+      "end": 537.06,
+      "aligned": false
+    },
+    {
+      "text": "Firstly, can you confirm that it's the performance of Cats on May the 28th at the Lion Theatre in London at 7:30 pm?",
+      "start": 537.06,
+      "end": 552.097,
+      "aligned": false
+    },
+    {
+      "text": "W: Yes, that's the one, and I will need two tickets please, not too close to the front.",
+      "start": 552.097,
+      "end": 558.78,
+      "aligned": false
+    },
+    {
+      "text": "M: Actually, all the tickets at the front are already sold out anyway.",
+      "start": 558.78,
+      "end": 569.783,
+      "aligned": false
+    },
+    {
+      "text": "But I can offer you two upstairs near the middle.",
+      "start": 569.783,
+      "end": 575.664,
+      "aligned": false
+    },
+    {
+      "text": "I assume that you don't want to be too high up.",
+      "start": 575.664,
+      "end": 582.054,
+      "aligned": false
+    },
+    {
+      "text": "W: Oh, my goodness, no. I'm scared of heights, and you can never see anything if you are too high up anyway.",
+      "start": 582.054,
+      "end": 594.466,
+      "aligned": false
+    },
+    {
+      "text": "M: No problem, madam.",
+      "start": 594.466,
+      "end": 597.066,
+      "aligned": false
+    },
+    {
+      "text": "I'll reserve those for you now, and all we need after that is the details of your card number and your full name, and then we are done.",
+      "start": 597.066,
+      "end": 612.662,
+      "aligned": false
+    },
+    {
+      "text": "Questions 8 to 11 are based on the conversation you have just heard.",
+      "start": 612.662,
+      "end": 620.363,
+      "aligned": false
+    },
+    {
+      "text": "Question 8.",
+      "start": 620.363,
+      "end": 623.06,
+      "aligned": true
+    },
+    {
+      "text": "Why does the woman call the man?",
+      "start": 623.06,
+      "end": 626.136,
+      "aligned": true
+    },
+    {
+      "text": "Question 9.",
+      "start": 626.136,
+      "end": 627.684,
+      "aligned": false
+    },
+    {
+      "text": "What do we learn about the woman's husband?",
+      "start": 627.684,
+      "end": 632.45,
+      "aligned": false
+    },
+    {
+      "text": "Question 10.",
+      "start": 632.45,
+      "end": 633.999,
+      "aligned": false
+    },
+    {
+      "text": "What does the man say about the tickets at the front?",
+      "start": 633.999,
+      "end": 640.389,
+      "aligned": false
+    },
+    {
+      "text": "Question 11.",
+      "start": 640.389,
+      "end": 641.938,
+      "aligned": false
+    },
+    {
+      "text": "What does the woman say she is scared of?",
+      "start": 641.938,
+      "end": 647.245,
+      "aligned": false
+    },
+    {
+      "text": "Conversation two.",
+      "start": 647.245,
+      "end": 648.923,
+      "aligned": false
+    },
+    {
+      "text": "W: Hi, John, why haven't you answered my text messages lately?",
+      "start": 648.923,
+      "end": 655.379,
+      "aligned": false
+    },
+    {
+      "text": "M: Oh, I didn't know you had sent any.",
+      "start": 655.379,
+      "end": 660.686,
+      "aligned": false
+    },
+    {
+      "text": "I turned off my phone almost a week ago and haven't turned it back on since then.",
+      "start": 660.686,
+      "end": 670.325,
+      "aligned": false
+    },
+    {
+      "text": "W: Why would you do something like that, when our phones make our lives so much more convenient?",
+      "start": 670.325,
+      "end": 680.668,
+      "aligned": false
+    },
+    {
+      "text": "M: Well, I downloaded an APP that recorded how much time I spent on my phone.",
+      "start": 680.668,
+      "end": 689.896,
+      "aligned": false
+    },
+    {
+      "text": "And I was shocked to realize I was using my phone an average of 8 hours a day, and on my worst day, I used it for 12 hours.",
+      "start": 689.896,
+      "end": 706.034,
+      "aligned": false
+    },
+    {
+      "text": "W: Were you addicted to mobile phone games?",
+      "start": 706.034,
+      "end": 710.832,
+      "aligned": false
+    },
+    {
+      "text": "I had a friend who was, and he sometimes played them all day and into the night.",
+      "start": 710.832,
+      "end": 723.92,
+      "aligned": false
+    },
+    {
+      "text": "M: No, my problem was I was spending too much time on social media, messaging friends and commenting on other people's posts.",
+      "start": 723.92,
+      "end": 733.111,
+      "aligned": false
+    },
+    {
+      "text": "W: I do all of that too, as well as shopping online and paying for everything with my phone.",
+      "start": 733.111,
+      "end": 743.963,
+      "aligned": false
+    },
+    {
+      "text": "That is really why I don't see how anyone could live without a mobile phone.",
+      "start": 743.963,
+      "end": 752.519,
+      "aligned": false
+    },
+    {
+      "text": "How do you buy things or communicate with your friends?",
+      "start": 752.519,
+      "end": 758.498,
+      "aligned": false
+    },
+    {
+      "text": "M: Since I stopped using my phone, I go to physical stores and pay in cash.",
+      "start": 758.498,
+      "end": 767.628,
+      "aligned": false
+    },
+    {
+      "text": "I've actually met friends for meals at cafés and restaurants.",
+      "start": 767.628,
+      "end": 773.639,
+      "aligned": false
+    },
+    {
+      "text": "W: That's great for you, but my friends and family don't live in this city, so we can't see each other often, and I don't have any choice but to chat with them online.",
+      "start": 773.639,
+      "end": 792.485,
+      "aligned": false
+    },
+    {
+      "text": "Questions 12 to 15 are based on the conversation you have just heard.",
+      "start": 792.485,
+      "end": 800.185,
+      "aligned": false
+    },
+    {
+      "text": "Question 12.",
+      "start": 800.185,
+      "end": 801.734,
+      "aligned": false
+    },
+    {
+      "text": "Why hasn't the man answered the woman's text messages lately?",
+      "start": 801.734,
+      "end": 807.24,
+      "aligned": false
+    },
+    {
+      "text": "Question 13.",
+      "start": 807.24,
+      "end": 809.197,
+      "aligned": false
+    },
+    {
+      "text": "What was the man shocked to realize after he downloaded the APP?",
+      "start": 809.197,
+      "end": 815.18,
+      "aligned": false
+    },
+    {
+      "text": "Question 14.",
+      "start": 815.18,
+      "end": 817.775,
+      "aligned": false
+    },
+    {
+      "text": "What did the man spend much time doing with his phone?",
+      "start": 817.775,
+      "end": 822.98,
+      "aligned": false
+    },
+    {
+      "text": "Question 15.",
+      "start": 822.98,
+      "end": 825.713,
+      "aligned": false
+    },
+    {
+      "text": "Why does the woman say she has to use her mobile phone?",
+      "start": 825.713,
+      "end": 832.7,
+      "aligned": false
+    },
+    {
+      "text": "Section C, Directions.",
+      "start": 832.7,
+      "end": 834.8,
+      "aligned": false
+    },
+    {
+      "text": "In this section, you will hear three passages.",
+      "start": 834.8,
+      "end": 839.598,
+      "aligned": false
+    },
+    {
+      "text": "At the end of each passage, you will hear three or four questions.",
+      "start": 839.598,
+      "end": 846.74,
+      "aligned": false
+    },
+    {
+      "text": "Both the passage and the questions will be spoken only once.",
+      "start": 846.74,
+      "end": 853.592,
+      "aligned": false
+    },
+    {
+      "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D. Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "start": 853.592,
+      "end": 874.289,
+      "aligned": false
+    },
+    {
+      "text": "Passage one.",
+      "start": 874.289,
+      "end": 875.806,
+      "aligned": false
+    },
+    {
+      "text": "If U.S. workers want to switch jobs, they'd better do it now.",
+      "start": 875.806,
+      "end": 883.279,
+      "aligned": false
+    },
+    {
+      "text": "Last year, job switchers earned far higher wage increases than those staying in their jobs.",
+      "start": 883.279,
+      "end": 892,
+      "aligned": true
+    },
+    {
+      "text": "But the gap is now closing.",
+      "start": 892,
+      "end": 895.647,
+      "aligned": true
+    },
+    {
+      "text": "A three-month moving average of annual wage increases from the Atlanta Federal Reserve Bank's Wage Tracker shows that U.S. job switchers got the highest wage increase last July, when the measure touched 8.5%.",
+      "start": 895.647,
+      "end": 914.785,
+      "aligned": false
+    },
+    {
+      "text": "Since then, it has gone up and down, and has been going steadily down since November.",
+      "start": 914.785,
+      "end": 925.1,
+      "aligned": true
+    },
+    {
+      "text": "The gap in wage gains between people who switched jobs and those who stayed in their jobs is now closing.",
+      "start": 925.1,
+      "end": 935.245,
+      "aligned": true
+    },
+    {
+      "text": "On average, people who changed jobs have almost always gotten better pay raises than those who stayed.",
+      "start": 935.245,
+      "end": 945.74,
+      "aligned": true
+    },
+    {
+      "text": "But in the past, the difference was usually around one percentage point.",
+      "start": 945.74,
+      "end": 951.88,
+      "aligned": true
+    },
+    {
+      "text": "In July though, the gap widened to 2.6 percentage points.",
+      "start": 951.88,
+      "end": 957.957,
+      "aligned": false
+    },
+    {
+      "text": "But now wage growth is slowing down for everyone, and job switchers are getting smaller wage bumps in their new jobs.",
+      "start": 957.957,
+      "end": 969.86,
+      "aligned": false
+    },
+    {
+      "text": "At the moment, those who change jobs get an average 7.3% raise every year, while those who stay get a 5.4% raise.",
+      "start": 969.86,
+      "end": 982.207,
+      "aligned": false
+    },
+    {
+      "text": "That suggests the demand for workers has reached, or is at least nearing, its peak.",
+      "start": 982.207,
+      "end": 990.795,
+      "aligned": false
+    },
+    {
+      "text": "The labor market is likely cooling, because even a shortage of workers isn't overcoming the historic imbalance between employers and employees in the U.S. The volume of income that workers take home as a proportion of what the U.S. economy produces is still falling.",
+      "start": 990.795,
+      "end": 1016.627,
+      "aligned": false
+    },
+    {
+      "text": "Questions 16 to 18 are based on the passage you have just heard.",
+      "start": 1016.627,
+      "end": 1024.165,
+      "aligned": false
+    },
+    {
+      "text": "Question 16.",
+      "start": 1024.165,
+      "end": 1025.714,
+      "aligned": false
+    },
+    {
+      "text": "What does the passage say about the gap in wage gains between job switchers and those who stay in their jobs?",
+      "start": 1025.714,
+      "end": 1037.584,
+      "aligned": false
+    },
+    {
+      "text": "Question 17.",
+      "start": 1037.584,
+      "end": 1039.133,
+      "aligned": false
+    },
+    {
+      "text": "What do we learn about wage growth now?",
+      "start": 1039.133,
+      "end": 1043.899,
+      "aligned": false
+    },
+    {
+      "text": "Question 18.",
+      "start": 1043.899,
+      "end": 1045.447,
+      "aligned": false
+    },
+    {
+      "text": "What is the labor market likely doing according to the passage?",
+      "start": 1045.447,
+      "end": 1051.902,
+      "aligned": false
+    },
+    {
+      "text": "Passage two.",
+      "start": 1051.902,
+      "end": 1053.419,
+      "aligned": false
+    },
+    {
+      "text": "Highly processed foods—the kinds made with lots of sugar, fat and salt—make up as much as 60% of the average American diet.",
+      "start": 1053.419,
+      "end": 1066.946,
+      "aligned": false
+    },
+    {
+      "text": "But a new study shows that their low price and convenience come at a cost to health.",
+      "start": 1066.946,
+      "end": 1076.716,
+      "aligned": false
+    },
+    {
+      "text": "The study found that when people ate a highly processed diet, they consumed about 500 more calories per day than they did when they ate a less processed diet.",
+      "start": 1076.716,
+      "end": 1093.048,
+      "aligned": false
+    },
+    {
+      "text": "They also gained two pounds over two weeks, even though both diets had the same amounts of nutrients, like sugar, fat, fiber and salt.",
+      "start": 1093.048,
+      "end": 1106.544,
+      "aligned": false
+    },
+    {
+      "text": "It wasn't a shock to find highly processed foods weren't healthy; other research has linked them to a higher risk of cancer and obesity.",
+      "start": 1106.544,
+      "end": 1120.071,
+      "aligned": false
+    },
+    {
+      "text": "What was unexpected was that sugar, fat and salt didn't seem to be what caused people to overeat.",
+      "start": 1120.071,
+      "end": 1130.349,
+      "aligned": false
+    },
+    {
+      "text": "This is the first trial that demonstrates that there is something about highly processed foods—independent of those nutrients—that causes people to overeat.",
+      "start": 1130.349,
+      "end": 1144.267,
+      "aligned": false
+    },
+    {
+      "text": "The study also found that, when eating a highly processed diet, people ate faster.",
+      "start": 1144.267,
+      "end": 1152.347,
+      "aligned": false
+    },
+    {
+      "text": "This could be one reason why they gained more weight.",
+      "start": 1152.347,
+      "end": 1158.195,
+      "aligned": false
+    },
+    {
+      "text": "Highly processed food tends to be softer, which makes it easier to chew and swallow.",
+      "start": 1158.195,
+      "end": 1166.817,
+      "aligned": false
+    },
+    {
+      "text": "One theory is that if you're eating more quickly, you're not giving your guts enough time to signal to your brain that you've had enough calories and that you're full.",
+      "start": 1166.817,
+      "end": 1183.528,
+      "aligned": false
+    },
+    {
+      "text": "By the time the brain gets that signal, you've already overeaten.",
+      "start": 1183.528,
+      "end": 1189.983,
+      "aligned": false
+    },
+    {
+      "text": "Questions 19 to 21 are based on the passage you have just heard.",
+      "start": 1189.983,
+      "end": 1197.522,
+      "aligned": false
+    },
+    {
+      "text": "Question 19.",
+      "start": 1197.522,
+      "end": 1199.07,
+      "aligned": false
+    },
+    {
+      "text": "What does a new study show about highly processed foods?",
+      "start": 1199.07,
+      "end": 1204.984,
+      "aligned": false
+    },
+    {
+      "text": "Question 20.",
+      "start": 1204.984,
+      "end": 1206.533,
+      "aligned": false
+    },
+    {
+      "text": "What are highly processed foods linked to, according to other research?",
+      "start": 1206.533,
+      "end": 1213.085,
+      "aligned": false
+    },
+    {
+      "text": "Question 21.",
+      "start": 1213.085,
+      "end": 1214.634,
+      "aligned": false
+    },
+    {
+      "text": "What do people tend to do when eating highly processed foods?",
+      "start": 1214.634,
+      "end": 1221.089,
+      "aligned": false
+    },
+    {
+      "text": "Passage three.",
+      "start": 1221.089,
+      "end": 1222.606,
+      "aligned": false
+    },
+    {
+      "text": "Women continue to spend more time than men taking care of children and doing chores around the house.",
+      "start": 1222.606,
+      "end": 1232.852,
+      "aligned": false
+    },
+    {
+      "text": "This is generally attributed to backward thinking and conservative values.",
+      "start": 1232.852,
+      "end": 1239.09,
+      "aligned": false
+    },
+    {
+      "text": "But new research shows that such differences could be linked to differences in the preferences of males and females.",
+      "start": 1239.09,
+      "end": 1250.235,
+      "aligned": false
+    },
+    {
+      "text": "The new study looked at how men and women were dividing work at home and why they divided it that way.",
+      "start": 1250.235,
+      "end": 1262.073,
+      "aligned": false
+    },
+    {
+      "text": "In general, both men and women took more responsibility for tasks they liked.",
+      "start": 1262.073,
+      "end": 1269.774,
+      "aligned": false
+    },
+    {
+      "text": "For example, men liked yard care and home maintenance more than women.",
+      "start": 1269.774,
+      "end": 1276.835,
+      "aligned": false
+    },
+    {
+      "text": "They leaned toward wanting primary responsibility for such tasks.",
+      "start": 1276.835,
+      "end": 1282.37,
+      "aligned": false
+    },
+    {
+      "text": "The researchers stated that differences in enjoyment of household and childcare tasks matched how men and women chose to split tasks.",
+      "start": 1282.37,
+      "end": 1294.63,
+      "aligned": false
+    },
+    {
+      "text": "The researchers added that there was not a single childcare task that men liked more than women.",
+      "start": 1294.63,
+      "end": 1304.464,
+      "aligned": false
+    },
+    {
+      "text": "Keep in mind, however, that, as with any research on group differences, there were large within-group differences.",
+      "start": 1304.464,
+      "end": 1318.02,
+      "aligned": false
+    },
+    {
+      "text": "The study's authors concluded that differences in men's and women's time spent on childcare and household tasks do not mean dissatisfaction.",
+      "start": 1318.02,
+      "end": 1326.949,
+      "aligned": false
+    },
+    {
+      "text": "The authors noted that previous research revealed gender differences in attitudes towards family and career.",
+      "start": 1326.949,
+      "end": 1339.04,
+      "aligned": false
+    },
+    {
+      "text": "These differences appear as early as six years old.",
+      "start": 1339.04,
+      "end": 1341.235,
+      "aligned": false
+    },
+    {
+      "text": "Girls that age already show more interest in helping and caring for others than boys do, and they already exhibit a greater orientation toward family versus career.",
+      "start": 1341.235,
+      "end": 1356.452,
+      "aligned": false
+    },
+    {
+      "text": "Questions 22 to 25 are based on the passage you have just heard.",
+      "start": 1356.452,
+      "end": 1363.99,
+      "aligned": false
+    },
+    {
+      "text": "Question 22.",
+      "start": 1363.99,
+      "end": 1365.539,
+      "aligned": false
+    },
+    {
+      "text": "How do people generally account for differences between men and women in the amount of time spent on housework?",
+      "start": 1365.539,
+      "end": 1373.04,
+      "aligned": false
+    },
+    {
+      "text": "Question 23.",
+      "start": 1373.04,
+      "end": 1374.58,
+      "aligned": false
+    },
+    {
+      "text": "What did men lean toward doing according to the new study?",
+      "start": 1374.58,
+      "end": 1384.525,
+      "aligned": false
+    },
+    {
+      "text": "Question 24.",
+      "start": 1384.525,
+      "end": 1386.074,
+      "aligned": false
+    },
+    {
+      "text": "What should we keep in mind as regards any research on group differences?",
+      "start": 1386.074,
+      "end": 1393.71,
+      "aligned": false
+    },
+    {
+      "text": "Question 25.",
+      "start": 1393.71,
+      "end": 1395.258,
+      "aligned": false
+    },
+    {
+      "text": "What did previous research reveal about gender differences in attitudes toward family and career?",
+      "start": 1395.258,
+      "end": 1403.533,
+      "aligned": false
+    }
+  ]
+}
